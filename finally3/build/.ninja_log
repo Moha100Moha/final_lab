@@ -1,0 +1,5 @@
+# ninja log v7
+255	332	8024302149303339	finally3.exe	4d24edf92ebaedc6
+19	1396	8024305740187973	CMakeFiles/imagehash.dir/hasher.cpp.obj	7ca9a91975694a86
+16	1404	8024305740158041	CMakeFiles/imagehash.dir/main.cpp.obj	2bc9c604a0c7e7f5
+1404	1570	8024305754038874	imagehash.exe	c9392b9fed96800

@@ -1,0 +1,9 @@
+===== SHA-256 Hash Comparison =====
+
+Hash (original image) :
+bac0a3945001a69ee634facc758110fcc16f8d3e37ac4ea86427973eec320b6c
+
+Hash (modified image) :
+5462706d43778d8784ea2c86f2f873d98a00241901c57bd1b53689341be1b1c4
+
+Match: NO — different

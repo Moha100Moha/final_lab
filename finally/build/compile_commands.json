@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/finally/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\voting.dir\\main.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\finally\\main.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/finally/main.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/finally/build/CMakeFiles/voting.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/finally/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\voting.dir\\voting.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\finally\\voting.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/finally/voting.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/finally/build/CMakeFiles/voting.dir/voting.cpp.obj"
+}
+]

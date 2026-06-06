@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/finally2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\hashtable.dir\\main.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\finally2\\main.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/finally2/main.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/finally2/build/CMakeFiles/hashtable.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/finally2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\hashtable.dir\\HashTable.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\finally2\\HashTable.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/finally2/HashTable.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/finally2/build/CMakeFiles/hashtable.dir/HashTable.cpp.obj"
+}
+]

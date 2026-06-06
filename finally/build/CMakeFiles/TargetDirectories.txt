@@ -1,0 +1,3 @@
+C:/Users/Mohammed/Desktop/Programming/finally/build/CMakeFiles/voting.dir
+C:/Users/Mohammed/Desktop/Programming/finally/build/CMakeFiles/edit_cache.dir
+C:/Users/Mohammed/Desktop/Programming/finally/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/finally3/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem C:/msys64/mingw64/include/opencv4 -g -std=gnu++17 -o CMakeFiles\\imagehash.dir\\main.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\finally3\\main.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/finally3/main.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/finally3/build/CMakeFiles/imagehash.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mohammed/Desktop/Programming/finally3/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem C:/msys64/mingw64/include/opencv4 -g -std=gnu++17 -o CMakeFiles\\imagehash.dir\\hasher.cpp.obj -c C:\\Users\\Mohammed\\Desktop\\Programming\\finally3\\hasher.cpp",
+  "file": "C:/Users/Mohammed/Desktop/Programming/finally3/hasher.cpp",
+  "output": "C:/Users/Mohammed/Desktop/Programming/finally3/build/CMakeFiles/imagehash.dir/hasher.cpp.obj"
+}
+]

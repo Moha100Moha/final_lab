@@ -1,0 +1,5 @@
+# ninja log v7
+323	460	8024244148752183	finally.exe	2d79a9f32c083376
+5	329	8024281999943572	CMakeFiles/voting.dir/main.cpp.obj	5bfac924cdf03dd5
+11	342	8024281999993410	CMakeFiles/voting.dir/voting.cpp.obj	69324fbf7dca7151
+342	425	8024282003315557	voting.exe	f39ebb6edd2f1f60
